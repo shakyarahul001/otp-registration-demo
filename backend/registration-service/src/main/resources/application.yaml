@@ -1,0 +1,19 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: registration-service
+  datasource:
+    url: jdbc:postgresql://localhost:5433/registration_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+notification:
+  service:
+    url: http://localhost:8082

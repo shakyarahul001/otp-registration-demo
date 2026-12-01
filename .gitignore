@@ -1,0 +1,11 @@
+.gradle/
+build/
+target/
+!gradle/wrapper/gradle-wrapper.jar
+node_modules/
+dist/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+.env
